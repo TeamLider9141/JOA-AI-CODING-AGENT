@@ -1,12 +1,7 @@
 {
-  "total": 1492,
-  "lastDate": "2026-12-05",
+  "total": 1512,
+  "lastDate": "2026-12-06",
   "history": [
-    {
-      "date": "2026-10-07",
-      "daily": 34,
-      "cumulative": 764
-    },
     {
       "date": "2026-10-08",
       "daily": 6,
@@ -301,6 +296,11 @@
       "date": "2026-12-05",
       "daily": 11,
       "cumulative": 1492
+    },
+    {
+      "date": "2026-12-06",
+      "daily": 20,
+      "cumulative": 1512
     }
   ]
 }
